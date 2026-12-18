@@ -3,7 +3,7 @@
 - **Mã đề:** 11
 - **Họ và tên:**
 - **Lớp:**
-- **Link repository GitHub:**
+- **Link repository GitHub:** https://github.com/minh-duy2608/HN-KS24-CNTT3_AIDD_Hackathon01
 - **Hệ điều hành:** Windows 11
 - **Phiên bản Java, Node.js:** OpenJDK 17.0.21.1 LTS (`ms-17.0.21.1`), Node.js v22.18.0 (npm 10.9.3)
 
